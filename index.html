@@ -956,6 +956,11 @@ form.demo{border-radius:16px;box-shadow:none!important}
 .zeshin-mark{display:block;width:30px;height:30px;object-fit:contain;max-width:none}
 @media (max-width:640px){.zeshin{flex-wrap:wrap;row-gap:8px}.zeshin .by{flex-basis:100%}}
 
+/* Business model note (small text) */
+.model-note{position:relative;display:flex;align-items:flex-start;gap:10px;margin:0;padding-top:16px;border-top:1px solid rgba(241,226,191,.14);font-size:13px;line-height:1.5;color:#D9D6E2}
+.model-note svg{width:16px;height:16px;flex:none;margin-top:2px;color:#F9D74E}
+.cine-model{margin:-8px 0 0;font-size:12.5px;letter-spacing:.02em;color:#A9ABBE;animation:fadeUp 1.1s .8s cubic-bezier(.2,.8,.2,1) both}
+
 @media (prefers-reduced-motion:reduce){.cine-stage .laptop{transform:none}}
 
 @media (prefers-reduced-motion:reduce){
@@ -1038,6 +1043,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
       <a class="btn cine-ghost" href="#features">Explore Features</a>
     </div>
     <div class="cine-meta"><span>₹990 / student / year</span><i></i><span>Faculty access free</span><i></i><span>Web &amp; mobile</span></div>
+    <p class="cine-model">Partnered with schools &middot; Subscription paid by parents</p>
 
     <div class="cine-stage" id="cineStage" aria-label="ClassKnot dashboard on a laptop and the parent app on a phone">
       <div class="laptop">
@@ -1289,13 +1295,14 @@ form.demo{border-radius:16px;box-shadow:none!important}
     <div class="sec-head center reveal">
       <span class="eyebrow">Pricing</span>
       <h2 id="price-h">One simple price. Every module included.</h2>
-      <p>You pay for students, not for staff or features. No setup fee and no hidden charges.</p>
+      <p>Priced per student, not per staff member or feature. No setup fee and no hidden charges.</p>
     </div>
     <div class="price-wrap">
       <div class="price-card reveal">
         <div class="price-top"><h3>ClassKnot for Schools</h3><span class="tagp">All 11 modules</span></div>
         <div class="amount"><b>₹990</b><span><strong>/ Student</strong><br>/ Academic Year</span></div>
         <div class="free-row"><b>FREE!</b><p>Faculty access. Add every teacher and staff member at no cost.</p></div>
+        <p class="model-note"><svg aria-hidden="true"><use href="#i-school"/></svg><span>ClassKnot partners directly with schools. The subscription is paid by parents.</span></p>
         <ul class="inc">
           <li><svg><use href="#i-check"/></svg>Parent app for every family</li>
           <li><svg><use href="#i-check"/></svg>Unlimited faculty logins</li>
