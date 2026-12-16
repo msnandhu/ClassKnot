@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ClassKnot | School Management Software for Indian Schools by Zeshin</title>
-<meta name="description" content="ClassKnot connects school management, teachers and parents in one app: attendance, exams, homework, online fees and parent–teacher chat. ₹990/student/year.">
-<meta name="keywords" content="school management software, school ERP India, school management app, parent teacher communication app, school fee management software, attendance management system, Tamil Nadu school software, ClassKnot, Zeshin">
+<meta name="description" content="ClassKnot connects schools, teachers and parents in one app: 26 features including attendance, notices, private chat, report cards, UPI fees, live school bus and gate passes. ₹990/student/year.">
+<meta name="keywords" content="school management software, school ERP India, school management app, parent teacher communication app, school bus tracking app, school gate pass app, school fee management software, attendance management system, Tamil Nadu school software, ClassKnot, Zeshin">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Zeshin">
 <link rel="canonical" href="https://www.classknot.in/">
@@ -19,7 +19,7 @@
 <meta property="og:locale" content="en_IN">
 <meta property="og:url" content="https://www.classknot.in/">
 <meta property="og:title" content="ClassKnot | One Platform. Every School Connection.">
-<meta property="og:description" content="ClassKnot connects school management, teachers and parents in one app: attendance, exams, homework, online fees and parent–teacher chat. ₹990/student/year.">
+<meta property="og:description" content="ClassKnot connects schools, teachers and parents in one app: 26 features including attendance, notices, private chat, report cards, UPI fees, live school bus and gate passes. ₹990/student/year.">
 <meta property="og:image" content="https://www.classknot.in/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ClassKnot | One Platform. Every School Connection.">
-<meta name="twitter:description" content="ClassKnot connects school management, teachers and parents in one app: attendance, exams, homework, online fees and parent–teacher chat. ₹990/student/year.">
+<meta name="twitter:description" content="ClassKnot connects schools, teachers and parents in one app: 26 features including attendance, notices, private chat, report cards, UPI fees, live school bus and gate passes. ₹990/student/year.">
 <meta name="twitter:image" content="https://www.classknot.in/og-image.jpg">
 
 <!-- Icons -->
@@ -968,8 +968,22 @@ form.demo{border-radius:16px;box-shadow:none!important}
   html{scroll-behavior:auto}
   .js .reveal.pending{transform:none}
 }
+
+/* Feature filter */
+.feat-filter{display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 22px}
+.feat-filter button{font:inherit;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--hair,var(--line));background:var(--surface);color:var(--muted);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.feat-filter button b{font-family:var(--f-mono);font-size:12px;font-weight:600;padding:1px 7px;border-radius:999px;background:var(--bg-soft);color:var(--muted)}
+.feat-filter button:hover{color:var(--ink);border-color:var(--hair-strong,var(--line))}
+.feat-filter button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.feat-filter button.on b{background:rgba(255,255,255,.18);color:inherit}
+.feat-filter button:focus-visible{outline:2px solid var(--royal);outline-offset:2px}
+.features .feat[hidden]{display:none}
+.features.filtered .feat.big{grid-column:auto}
+@media (min-width:601px){.features:not(.filtered) .feat:last-child{grid-column:span 2}}
+.features.filtered .feat.big .mini{display:none}
+@media (max-width:600px){.feat-filter{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.feat-filter::-webkit-scrollbar{display:none}.feat-filter button{flex:none}}
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.classknot.in/#zeshin", "name": "Zeshin", "slogan": "Beyond the Build", "url": "https://www.classknot.in/", "logo": "https://www.classknot.in/assets/logo.png", "contactPoint": [{"@type": "ContactPoint", "telephone": "+91-6374169846", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English"]}], "email": "blunar.company@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Ramanathapuram", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClassKnot", "alternateName": "ClassKnot School Management Software", "description": "School management software that connects students, parents, teachers and school management: attendance, exams and results, homework, online fee payments, timetables and parent–teacher communication.", "applicationCategory": "EducationalApplication", "applicationSubCategory": "School Management Software", "operatingSystem": "Web", "url": "https://www.classknot.in/", "image": "https://www.classknot.in/og-image.jpg", "publisher": {"@id": "https://www.classknot.in/#zeshin"}, "featureList": ["Student Management", "Parent Portal", "Teacher Management", "Homework & Assignments", "Examination & Results", "Attendance Management", "Timetable & Scheduling", "Fees & Accounts", "Parent–Teacher Communication", "Reports & Analytics", "School Administration"], "offers": {"@type": "Offer", "price": "990", "priceCurrency": "INR", "description": "Per student, per academic year. Faculty access free.", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "990", "priceCurrency": "INR", "unitText": "per student per academic year"}}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "ClassKnot", "url": "https://www.classknot.in/", "publisher": {"@id": "https://www.classknot.in/#zeshin"}, "inLanguage": "en-IN"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.classknot.in/#zeshin", "name": "Zeshin", "slogan": "Beyond the Build", "url": "https://www.classknot.in/", "logo": "https://www.classknot.in/assets/logo.png", "contactPoint": [{"@type": "ContactPoint", "telephone": "+91-6374169846", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English"]}], "email": "blunar.company@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Ramanathapuram", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClassKnot", "alternateName": "ClassKnot School Management Software", "description": "School management app that connects parents, teachers and the school office: attendance, notices and consent forms, private parent–teacher chat, report cards with CBSE grades, UPI fee payments, live school bus tracking, early pickup gate passes and more, in English, Hindi and Tamil.", "applicationCategory": "EducationalApplication", "applicationSubCategory": "School Management Software", "operatingSystem": "Android, iOS", "url": "https://www.classknot.in/", "image": "https://www.classknot.in/og-image.jpg", "publisher": {"@id": "https://www.classknot.in/#zeshin"}, "featureList": ["Today at a glance", "Notices, consent forms & polls", "Delivery reports", "Help me write", "Private parent–teacher chat", "Masked calling", "Class parent groups", "One-tap attendance", "Leave requests", "Timetable", "Report cards with CBSE grades", "Parent–teacher meetings", "Concerns with escalation", "Behaviour points", "Student portfolio", "Photo albums", "School calendar", "Live school bus", "Early pickup gate pass", "UPI fee payments", "Emergency alert", "Unread follow-up", "School overview", "Quick setup & ERP sync", "English, हिन्दी & தமிழ்", "Data saver & offline"], "offers": {"@type": "Offer", "price": "990", "priceCurrency": "INR", "description": "Per student, per academic year. Faculty access free.", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "990", "priceCurrency": "INR", "unitText": "per student per academic year"}}, "inLanguage": ["en", "hi", "ta"]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "ClassKnot", "url": "https://www.classknot.in/", "publisher": {"@id": "https://www.classknot.in/#zeshin"}, "inLanguage": "en-IN"}]</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -998,6 +1012,18 @@ form.demo{border-radius:16px;box-shadow:none!important}
     <symbol id="i-lock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 018 0v3M12 14.5v2.5"/></g></symbol>
     <symbol id="i-folder" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 015.5 5H10l2 2.5h6.5A2.5 2.5 0 0121 10v7.5a2.5 2.5 0 01-2.5 2.5h-13A2.5 2.5 0 013 17.5z"/><path d="M8 13.5h8"/></g></symbol>
     <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.3 14.7L2.3 21.8l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 013 3L8 19z"/><path d="M14.5 6.5l3 3M18 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.4-2.3 1.4a11 11 0 005.2 5.2l1.4-2.3L19 14.5V18a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L2.5 20h19z"/><path d="M12 10v4.5M12 17.3v.2"/></g></symbol>
+    <symbol id="i-flag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4M5 4.5h11l-2 4 2 4H5"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-image" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8.5 8.5"/></g></symbol>
+    <symbol id="i-bus" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="14" rx="3"/><path d="M4 11h16M7.5 17.5V20M16.5 17.5V20"/><circle cx="8" cy="14.3" r=".6" fill="currentColor"/><circle cx="16" cy="14.3" r=".6" fill="currentColor"/></g></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="4"/><path d="M11 11l9-9M16 6l3 3M14 8l2 2"/></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+    <symbol id="i-leave" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9.5 13.5l5 4M14.5 13.5l-5 4"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3"/><circle cx="5" cy="10" r="2.2"/><circle cx="19" cy="10" r="2.2"/><path d="M7 20c.6-3 2.5-4.8 5-4.8s4.4 1.8 5 4.8M1.8 18c.3-2 1.4-3.3 3.2-3.3M22.2 18c-.3-2-1.4-3.3-3.2-3.3"/></g></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></g></symbol>
     <symbol id="i-in" viewBox="0 0 24 24"><g fill="currentColor"><rect x="4" y="9.5" width="3.2" height="10.5" rx=".6"/><circle cx="5.6" cy="5.6" r="1.9"/><path d="M10 9.5h3v1.5c.6-1 1.8-1.8 3.4-1.8 2.6 0 3.6 1.7 3.6 4.4V20h-3.2v-5.6c0-1.4-.4-2.3-1.7-2.3-1.4 0-2 .9-2 2.4V20H10z"/></g></symbol>
@@ -1105,7 +1131,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
 
 <div class="strip">
   <div class="wrap strip-in">
-    <div><svg><use href="#i-layers"/></svg><b>11 modules</b> in one platform</div>
+    <div><svg><use href="#i-layers"/></svg><b>26 features</b> in one app</div>
     <div><svg><use href="#i-parent"/></svg>Students, parents, teachers &amp; management</div>
     <div><svg><use href="#i-shield"/></svg><b>Role-based access</b> to every record</div>
   </div>
@@ -1150,27 +1176,49 @@ form.demo{border-radius:16px;box-shadow:none!important}
 <section class="sec" id="features" aria-labelledby="feat-h" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow">Features &amp; modules</span>
-      <h2 id="feat-h">Eleven modules. One login.</h2>
-      <p>A complete school ERP: student records, attendance, exams, fees, timetables and parent communication, from the morning roll call to the year-end report card.</p>
+      <span class="eyebrow">Features</span>
+      <h2 id="feat-h">Twenty-six features. One app.</h2>
+      <p>Everything here is in the ClassKnot app today, on Android and iPhone, in English, हिन्दी and தமிழ். Parents, teachers and the school office each get the tools they need, from one login.</p>
     </div>
-    <div class="features">
-      <article class="feat big reveal">
-        <span class="ic"><svg><use href="#i-student"/></svg></span>
-        <h3>Student Management</h3>
-        <p>Admissions, profiles, siblings, documents, transfer certificates and promotions. Each student's full history from LKG to Class 12 sits in one profile.</p>
-        <div class="mini"><div><b>1,248</b>Students</div><div><b>42</b>Sections</div><div><b>12</b>TCs issued</div></div>
+    <div class="feat-filter reveal" role="group" aria-label="Show features for">
+      <button type="button" class="on" data-f="all" aria-pressed="true">All <b>26</b></button>
+      <button type="button" data-f="p" aria-pressed="false">Parents <b>21</b></button>
+      <button type="button" data-f="t" aria-pressed="false">Teachers <b>19</b></button>
+      <button type="button" data-f="a" aria-pressed="false">School office <b>15</b></button>
+    </div>
+    <div class="features" id="featGrid">
+      <article class="feat big reveal" data-for="p">
+        <span class="ic"><svg><use href="#i-sun"/></svg></span>
+        <h3>Today, at a glance</h3>
+        <p>A morning snapshot for each child: present, absent, late or on leave, anything that needs the parent's reply, homework due and the latest updates.</p>
+        <div class="mini"><div><b>Present</b>Marked 8:41 AM</div><div><b>2</b>Need your reply</div><div><b>1</b>Homework due</div></div>
+        <div class="who"><span>Parents</span></div>
       </article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-parent"/></svg></span><h3>Parent Portal</h3><p>A dedicated family login with every child linked. Progress, fees and circulars on the parent's phone.</p><div class="who"><span>Parents</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-teacher"/></svg></span><h3>Teacher Management</h3><p>Staff profiles, subject and class allocation, workload and leave in one place.</p><div class="who"><span>Admin</span><span>Teachers</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-book"/></svg></span><h3>Homework &amp; Assignments</h3><p>Post work with files and due dates, track submissions, and parents see it the same evening.</p><div class="who"><span>Teachers</span><span>Parents</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-exam"/></svg></span><h3>Examination &amp; Results</h3><p>Schedule unit tests and term exams, enter marks by subject and publish report cards in one click.</p><div class="who"><span>Teachers</span><span>Admin</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-attend"/></svg></span><h3>Attendance Management</h3><p>One-tap student attendance with parent alerts, plus faculty check-ins and monthly summaries.</p><div class="who"><span>Teachers</span><span>Admin</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-cal"/></svg></span><h3>Timetable &amp; Scheduling</h3><p>Clash-free period timetables, substitutions, events and holiday calendars.</p><div class="who"><span>Admin</span><span>Students</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-rupee"/></svg></span><h3>Fees &amp; Accounts</h3><p>Fee heads, concessions, online payments by UPI or card, receipts, dues and expenses.</p><div class="who"><span>Accounts</span><span>Parents</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-chat"/></svg></span><h3>Parent–Teacher Communication</h3><p>Private, logged chat and announcements. No personal phone numbers shared.</p><div class="who"><span>Teachers</span><span>Parents</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-chart"/></svg></span><h3>Reports &amp; Analytics</h3><p>Attendance, results and collections by class, section or month, ready to export.</p><div class="who"><span>Management</span></div></article>
-      <article class="feat reveal"><span class="ic"><svg><use href="#i-school"/></svg></span><h3>School Administration</h3><p>Circulars, approvals, certificates and staff records, all handled from one dashboard.</p><div class="who"><span>Management</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-bell"/></svg></span><h3>Notices, consent forms &amp; polls</h3><p>Announcements, homework, consent forms, polls and emergency posts to a class or chosen students, with up to 5 attachments. Send now or schedule for later.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="t a"><span class="ic"><svg><use href="#i-chart"/></svg></span><h3>Delivery reports</h3><p>See who has read, acknowledged or answered every post, and remind the parents who haven't with one tap.</p><div class="who"><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="t a"><span class="ic"><svg><use href="#i-pen"/></svg></span><h3>Help me write</h3><p>Turns a short note into a clear notice, or improves, shortens and simplifies a draft. Preview it first, and undo if you like.</p><div class="who"><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-chat"/></svg></span><h3>Private parent–teacher chat</h3><p>One-to-one chat with each child's teachers. Office hours are shown, so families know when to expect a reply.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-phone"/></svg></span><h3>Masked calling</h3><p>Call from the chat during office hours. Neither the parent nor the teacher sees the other's number.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-users"/></svg></span><h3>Class parent groups</h3><p>Moderated groups where parents appear as "Arjun's parent". Numbers and emails can't be posted, and reported messages are held for review.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-attend"/></svg></span><h3>One-tap attendance</h3><p>Everyone starts present. Mark absent, late or on leave, and families of absent children are alerted straight away.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-leave"/></svg></span><h3>Leave requests</h3><p>Parents apply with dates, a reason and a document. The class teacher approves or declines, and the family is told either way.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-clock"/></svg></span><h3>Timetable</h3><p>Monday-to-Saturday periods with no overlaps. Parents see today's periods with the current one highlighted.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-exam"/></svg></span><h3>Report cards with CBSE grades</h3><p>Marks (half marks allowed), attendance and remarks for each term, graded on the CBSE eight-point scale. Families are notified on publish.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-cal"/></svg></span><h3>Parent–teacher meetings</h3><p>Teachers offer 5 to 30 minute slots. Families book first come, first served, and add a note so the teacher can prepare.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-flag"/></svg></span><h3>Concerns with escalation</h3><p>Raise a concern about academics, transport, fees or more. No reply in 48 hours and it goes to the principal automatically.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-star"/></svg></span><h3>Behaviour points</h3><p>Praise and needs-work points with a short note parents can read. The school sets its own list of up to 20 items.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-folder"/></svg></span><h3>Student portfolio</h3><p>A timeline of each child's work samples, achievements, observations and milestones, with photos.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p t"><span class="ic"><svg><use href="#i-image"/></svg></span><h3>Photo albums</h3><p>Class and school albums, up to 30 photos at a time, compressed on the phone to save data.</p><div class="who"><span>Parents</span><span>Teachers</span></div></article>
+      <article class="feat reveal" data-for="p a"><span class="ic"><svg><use href="#i-cal"/></svg></span><h3>School calendar</h3><p>Holidays, exams, events and parent–teacher meetings, set by the school and visible to every family.</p><div class="who"><span>Parents</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-bus"/></svg></span><h3>Live school bus</h3><p>Parents see how many stops away the bus is and get alerts when the trip starts and nears their stop. Only riders' families can follow it.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-key"/></svg></span><h3>Early pickup gate pass</h3><p>An approved request gives a single-use 6-digit code for that day. Gate staff check the code and the named person before handing over the child.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p a"><span class="ic"><svg><use href="#i-rupee"/></svg></span><h3>UPI fee payments</h3><p>Parents pay through their own UPI app straight to the school's account, and the office verifies the UTR. ClassKnot never holds the money.</p><div class="who"><span>Parents</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p a"><span class="ic"><svg><use href="#i-alert"/></svg></span><h3>Emergency alert</h3><p>A loud notification and an SMS to every parent, for closures and urgent safety messages.</p><div class="who"><span>Parents</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="a"><span class="ic"><svg><use href="#i-bolt"/></svg></span><h3>Unread follow-up</h3><p>For must-read notices, ClassKnot steps up from push to WhatsApp, SMS and a voice call until the parent opens it.</p><div class="who"><span>School office</span></div></article>
+      <article class="feat reveal" data-for="a"><span class="ic"><svg><use href="#i-layers"/></svg></span><h3>School overview</h3><p>Attendance rate, unmarked classes, notice open rates, open and escalated concerns, and fees due and collected, on one screen.</p><div class="who"><span>School office</span></div></article>
+      <article class="feat reveal" data-for="a"><span class="ic"><svg><use href="#i-school"/></svg></span><h3>Quick setup &amp; ERP sync</h3><p>Import staff and students from CSV, brand the app with your logo and colour, or sync from your ERP every night.</p><div class="who"><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-globe"/></svg></span><h3>English, हिन्दी &amp; தமிழ்</h3><p>The whole app in three languages. Notices and chats can be translated into the reader's language, with the original always a tap away.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
+      <article class="feat reveal" data-for="p t a"><span class="ic"><svg><use href="#i-device"/></svg></span><h3>Data saver &amp; offline</h3><p>Lighter uploads for basic phones and slow networks. The last 30 days of updates stay readable without a connection.</p><div class="who"><span>Parents</span><span>Teachers</span><span>School office</span></div></article>
     </div>
   </div>
 </section>
@@ -1182,15 +1230,15 @@ form.demo{border-radius:16px;box-shadow:none!important}
       <div class="sec-head">
         <span class="eyebrow">Parent Portal</span>
         <h2 id="par-h">Every parent, connected to every school day.</h2>
-        <p>Parents see what happened in class today, not just at the end of term. One secure login covers every child in the family.</p>
+        <p>Parents see what happened in class today, not just at the end of term. One login covers every child in the family, and each family sees only its own children.</p>
       </div>
       <ul class="checks">
-        <li><span class="ci"><svg><use href="#i-lock"/></svg></span><div><b>Dedicated parent login</b><small>Mobile number and OTP, one account for siblings</small></div></li>
-        <li><span class="ci"><svg><use href="#i-trend"/></svg></span><div><b>Performance tracking</b><small>Subject-wise marks and trends across terms</small></div></li>
-        <li><span class="ci"><svg><use href="#i-book"/></svg></span><div><b>Homework</b><small>Daily assignments with files and due dates</small></div></li>
-        <li><span class="ci"><svg><use href="#i-cal"/></svg></span><div><b>Exam schedules</b><small>Timetables, portions and report cards</small></div></li>
-        <li><span class="ci"><svg><use href="#i-wallet"/></svg></span><div><b>Fee payments</b><small>Pay online and download receipts instantly</small></div></li>
-        <li><span class="ci"><svg><use href="#i-chat"/></svg></span><div><b>Direct teacher chat</b><small>Message class and subject teachers privately</small></div></li>
+        <li><span class="ci"><svg><use href="#i-lock"/></svg></span><div><b>Sign in with an OTP</b><small>No passwords. One account for every child, even across schools</small></div></li>
+        <li><span class="ci"><svg><use href="#i-sun"/></svg></span><div><b>Today, at a glance</b><small>Attendance, things to reply to and homework due each morning</small></div></li>
+        <li><span class="ci"><svg><use href="#i-exam"/></svg></span><div><b>Report cards &amp; attendance</b><small>Marks, CBSE grades, remarks and a month-by-month record</small></div></li>
+        <li><span class="ci"><svg><use href="#i-bus"/></svg></span><div><b>Live school bus</b><small>Stops away, and an alert when the bus nears your stop</small></div></li>
+        <li><span class="ci"><svg><use href="#i-wallet"/></svg></span><div><b>Fees by UPI</b><small>Pay from your own UPI app, straight to the school</small></div></li>
+        <li><span class="ci"><svg><use href="#i-chat"/></svg></span><div><b>Private teacher chat &amp; calls</b><small>Your number stays hidden, in chats, groups and calls</small></div></li>
       </ul>
     </div>
     <div class="phones reveal" aria-label="Parent app screens: progress and teacher chat">
@@ -1221,7 +1269,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
         </div>
       </div>
       <div class="float-card login-chip" aria-hidden="true"><span class="ic"><svg><use href="#i-lock"/></svg></span><div><b>Parent login</b><small>OTP verified</small></div></div>
-      <div class="float-card fee-chip" aria-hidden="true" style="animation-delay:-3s"><span class="ic"><svg><use href="#i-rupee"/></svg></span><div><b>₹12,400 paid</b><small>Receipt sent</small></div></div>
+      <div class="float-card fee-chip" aria-hidden="true" style="animation-delay:-3s"><span class="ic"><svg><use href="#i-rupee"/></svg></span><div><b>₹12,400 paid</b><small>UPI · verified by school</small></div></div>
     </div>
   </div>
 </section>
@@ -1236,11 +1284,11 @@ form.demo{border-radius:16px;box-shadow:none!important}
         <p>Principals and correspondents see the state of the school at any moment, without waiting for a report.</p>
       </div>
       <ul class="mgmt-list">
-        <li><span class="ci"><svg><use href="#i-layers"/></svg></span><div><b>Centralized administration</b><small>Admissions, circulars and approvals in one workflow</small></div></li>
-        <li><span class="ci"><svg><use href="#i-clock"/></svg></span><div><b>Faculty attendance</b><small>Check-ins, leave requests and payroll-ready summaries</small></div></li>
-        <li><span class="ci"><svg><use href="#i-wallet"/></svg></span><div><b>Accounts</b><small>Live collections, dues, concessions and expenses</small></div></li>
-        <li><span class="ci"><svg><use href="#i-folder"/></svg></span><div><b>Student records</b><small>Complete, searchable profiles with documents and history</small></div></li>
-        <li><span class="ci"><svg><use href="#i-bolt"/></svg></span><div><b>Digital school operations</b><small>Timetables, events, reports and certificates without paper</small></div></li>
+        <li><span class="ci"><svg><use href="#i-layers"/></svg></span><div><b>School overview</b><small>Attendance, notice open rates, concerns and fees on one screen</small></div></li>
+        <li><span class="ci"><svg><use href="#i-wallet"/></svg></span><div><b>Fee requests &amp; UPI verification</b><small>Raise fees by class, confirm UTRs, record cash and cheques</small></div></li>
+        <li><span class="ci"><svg><use href="#i-alert"/></svg></span><div><b>Emergency alert &amp; unread follow-up</b><small>Loud alert and SMS to every parent; push, WhatsApp, SMS and voice for unread notices</small></div></li>
+        <li><span class="ci"><svg><use href="#i-bus"/></svg></span><div><b>Bus routes &amp; gate passes</b><small>Routes, stops and riders; single-use pickup codes checked at the gate</small></div></li>
+        <li><span class="ci"><svg><use href="#i-folder"/></svg></span><div><b>Quick setup</b><small>Import staff and students from CSV, or sync nightly from your ERP</small></div></li>
       </ul>
     </div>
     <div class="mgmt-stage reveal" aria-label="ClassKnot management dashboard on a laptop">
@@ -1248,7 +1296,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
         <div class="lid">
           <div class="screen">
             <div class="main">
-              <div class="main-top"><div><h4>Accounts &amp; staff · Term 2</h4><small>2026–27 · as of today</small></div><span class="chip good">+₹1.2L this week</span></div>
+              <div class="main-top"><div><h4>School overview · Term 2</h4><small>2026–27 · as of today</small></div><span class="chip good">+₹1.2L this week</span></div>
               <div class="kpis">
                 <div class="kpi"><small>Expected</small><b>₹24.6L</b></div>
                 <div class="kpi"><small>Collected</small><b>₹18.4L</b></div>
@@ -1265,13 +1313,13 @@ form.demo{border-radius:16px;box-shadow:none!important}
                   </div>
                 </div>
                 <div class="panel">
-                  <h5>Faculty today</h5>
+                  <h5>Concerns this week</h5>
                   <div class="scroll-x">
                     <table class="att-table">
                       <tbody>
-                        <tr><td><span class="dot" style="background:var(--good)"></span>Present</td><td>78</td></tr>
-                        <tr><td><span class="dot" style="background:var(--warn)"></span>On leave</td><td>5</td></tr>
-                        <tr><td><span class="dot" style="background:var(--faint)"></span>Substitutes</td><td>3</td></tr>
+                        <tr><td><span class="dot" style="background:var(--good)"></span>Resolved</td><td>18</td></tr>
+                        <tr><td><span class="dot" style="background:var(--warn)"></span>Open</td><td>5</td></tr>
+                        <tr><td><span class="dot" style="background:var(--faint)"></span>Escalated</td><td>1</td></tr>
                       </tbody>
                     </table>
                   </div>
@@ -1283,8 +1331,8 @@ form.demo{border-radius:16px;box-shadow:none!important}
         <div class="base"></div>
         <div class="shadow-floor"></div>
       </div>
-      <div class="float-card top" aria-hidden="true"><span class="ic"><svg><use href="#i-folder"/></svg></span><div><b>TC approved</b><small>Class 9-C · digitally signed</small></div></div>
-      <div class="float-card" aria-hidden="true"><span class="ic"><svg><use href="#i-chart"/></svg></span><div><b>Monthly report ready</b><small>Attendance · October</small></div></div>
+      <div class="float-card top" aria-hidden="true"><span class="ic"><svg><use href="#i-bus"/></svg></span><div><b>Bus 3 · trip started</b><small>Parents notified on route</small></div></div>
+      <div class="float-card" aria-hidden="true"><span class="ic"><svg><use href="#i-chart"/></svg></span><div><b>Circular read by 94%</b><small>Reminder sent to the rest</small></div></div>
     </div>
   </div>
 </section>
@@ -1299,7 +1347,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
     </div>
     <div class="price-wrap">
       <div class="price-card reveal">
-        <div class="price-top"><h3>ClassKnot for Schools</h3><span class="tagp">All 11 modules</span></div>
+        <div class="price-top"><h3>ClassKnot for Schools</h3><span class="tagp">All 26 features</span></div>
         <div class="amount"><b>₹990</b><span><strong>/ Student</strong><br>/ Academic Year</span></div>
         <div class="free-row"><b>FREE!</b><p>Faculty access. Add every teacher and staff member at no cost.</p></div>
         <p class="model-note"><svg aria-hidden="true"><use href="#i-school"/></svg><span>ClassKnot partners directly with schools. The subscription is paid by parents.</span></p>
@@ -1329,10 +1377,10 @@ form.demo{border-radius:16px;box-shadow:none!important}
     </div>
     <div class="why">
       <article class="reveal"><span class="num" aria-hidden="true">01</span><svg><use href="#i-layers"/></svg><h3>Unified School Ecosystem</h3><p>Students, parents, teachers and management on one platform instead of separate apps, registers and spreadsheets.</p></article>
-      <article class="reveal"><span class="num" aria-hidden="true">02</span><svg><use href="#i-bolt"/></svg><h3>Simplified Administration</h3><p>Admissions, fees, certificates and approvals done in minutes, without files moving between desks.</p></article>
+      <article class="reveal"><span class="num" aria-hidden="true">02</span><svg><use href="#i-bolt"/></svg><h3>Simplified Administration</h3><p>Fees, leave, gate passes, concerns and approvals handled in minutes, without files moving between desks.</p></article>
       <article class="reveal"><span class="num" aria-hidden="true">03</span><svg><use href="#i-chat"/></svg><h3>Better Parent–Teacher Communication</h3><p>Private, structured conversations that keep families informed without flooding teachers' phones.</p></article>
-      <article class="reveal"><span class="num" aria-hidden="true">04</span><svg><use href="#i-device"/></svg><h3>Digital Accessibility</h3><p>Works on any phone, tablet or computer, with an interface first-time users pick up quickly.</p></article>
-      <article class="reveal"><span class="num" aria-hidden="true">05</span><svg><use href="#i-shield"/></svg><h3>Centralized Information</h3><p>Every record in one secure place, with role-based access so each person sees exactly what they should.</p></article>
+      <article class="reveal"><span class="num" aria-hidden="true">04</span><svg><use href="#i-device"/></svg><h3>Digital Accessibility</h3><p>Android and iPhone, in English, हिन्दी and தமிழ், with a data saver and offline mode for basic phones and slow networks.</p></article>
+      <article class="reveal"><span class="num" aria-hidden="true">05</span><svg><use href="#i-shield"/></svg><h3>Centralized Information</h3><p>Every record in one secure place. Parents see only their own children, and phone numbers are never shown to other parents.</p></article>
     </div>
   </div>
 </section>
@@ -1470,6 +1518,17 @@ form.demo{border-radius:16px;box-shadow:none!important}
   })();
 
 
+
+  (function(){
+    var bar=document.querySelector('.feat-filter'),grid=document.getElementById('featGrid');if(!bar||!grid)return;
+    var cards=[].slice.call(grid.querySelectorAll('.feat'));
+    bar.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;var f=b.getAttribute('data-f');
+      [].forEach.call(bar.querySelectorAll('button'),function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});
+      grid.classList.toggle('filtered',f!=='all');
+      cards.forEach(function(c){var show=f==='all'||(' '+c.getAttribute('data-for')+' ').indexOf(' '+f+' ')>-1;c.hidden=!show;if(show)c.classList.remove('pending')});
+    });
+  })();
 
   function toast(m){var t=document.createElement('div');t.className='toast';t.setAttribute('role','status');t.textContent=m;document.body.appendChild(t);setTimeout(function(){t.remove()},1800)}
   function selectText(el){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)}
