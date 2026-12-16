@@ -40,7 +40,7 @@ After deploying, add the domain to **Google Search Console** and submit `sitemap
 ## Contact
 
 - WhatsApp: +91 63741 69846
-- Email: blunar.company@gmail.com
+- Email: zeshin.company@gmail.com
 - Ramanathapuram, Tamil Nadu
 
 © 2026 Zeshin. All rights reserved.
