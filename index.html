@@ -3,12 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ClassKnot | School Management Software for Indian Schools by Zeshin</title>
-<meta name="description" content="ClassKnot connects schools, teachers and parents in one app: 43 features including attendance, notices, private chat, report cards, UPI fees, live school bus and gate passes. ₹990/student/year.">
-<meta name="keywords" content="school management software, school ERP India, school management app, parent teacher communication app, school bus tracking app, school gate pass app, school fee management software, attendance management system, Tamil Nadu school software, ClassKnot, Zeshin">
+<title>ClassKnot – School Management App for Indian Schools</title>
+<meta name="description" content="School management app for Indian schools: attendance alerts, parent–teacher chat, report cards, UPI fees, bus tracking &amp; gate passes. English, Hindi &amp; Tamil.">
+<meta name="keywords" content="school app India, parent teacher app Tamil Nadu, school attendance app, school fee UPI app, school notice app, CBSE report card software, பள்ளி மேலாண்மை செயலி, school management software, school ERP India, school management app, parent teacher communication app, school bus tracking app, school gate pass app, school fee management software, attendance management system, Tamil Nadu school software, ClassKnot, Zeshin">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Zeshin">
-<link rel="canonical" href="https://www.classknot.in/">
+<link rel="canonical" href="https://classknot.zeshin.in/">
+<link rel="alternate" hreflang="en-IN" href="https://classknot.zeshin.in/">
+<link rel="alternate" hreflang="x-default" href="https://classknot.zeshin.in/">
+<meta name="application-name" content="ClassKnot">
+<meta name="apple-mobile-web-app-title" content="ClassKnot">
+<meta name="format-detection" content="telephone=no">
 <meta name="theme-color" content="#2B2D3E">
 <meta name="geo.region" content="IN-TN">
 <meta name="geo.placename" content="Ramanathapuram">
@@ -17,24 +22,26 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ClassKnot">
 <meta property="og:locale" content="en_IN">
-<meta property="og:url" content="https://www.classknot.in/">
-<meta property="og:title" content="ClassKnot | One Platform. Every School Connection.">
-<meta property="og:description" content="ClassKnot connects schools, teachers and parents in one app: 43 features including attendance, notices, private chat, report cards, UPI fees, live school bus and gate passes. ₹990/student/year.">
-<meta property="og:image" content="https://www.classknot.in/og-image.jpg">
+<meta property="og:url" content="https://classknot.zeshin.in/">
+<meta property="og:title" content="ClassKnot – School Management App for Parents, Teachers &amp; Schools">
+<meta property="og:description" content="School management app for Indian schools: attendance alerts, parent–teacher chat, report cards, UPI fees, bus tracking &amp; gate passes. English, Hindi &amp; Tamil.">
+<meta property="og:image" content="https://classknot.zeshin.in/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:alt" content="ClassKnot logo with the line One Platform. Every School Connection.">
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ClassKnot | One Platform. Every School Connection.">
-<meta name="twitter:description" content="ClassKnot connects schools, teachers and parents in one app: 43 features including attendance, notices, private chat, report cards, UPI fees, live school bus and gate passes. ₹990/student/year.">
-<meta name="twitter:image" content="https://www.classknot.in/og-image.jpg">
+<meta name="twitter:title" content="ClassKnot – School Management App for Parents, Teachers &amp; Schools">
+<meta name="twitter:description" content="School management app for Indian schools: attendance alerts, parent–teacher chat, report cards, UPI fees, bus tracking &amp; gate passes. English, Hindi &amp; Tamil.">
+<meta name="twitter:image" content="https://classknot.zeshin.in/og-image.jpg">
+<meta name="twitter:image:alt" content="ClassKnot logo with the line One Platform. Every School Connection.">
 
 <!-- Icons -->
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<link rel="preload" as="image" href="assets/logo-light.png">
+<link rel="preload" as="image" href="assets/logo-light.png" fetchpriority="high">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -969,6 +976,18 @@ form.demo{border-radius:16px;box-shadow:none!important}
   .js .reveal.pending{transform:none}
 }
 
+
+/* FAQ */
+.faq-wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+.faq{display:grid;gap:10px}
+.faq-i{border:1px solid var(--hair,var(--line));border-radius:14px;background:var(--surface);padding:0 20px}
+.faq-i summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:18px 0;font-family:var(--f-display);font-weight:600;font-size:16.5px;color:var(--ink)}
+.faq-i summary::-webkit-details-marker{display:none}
+.faq-i summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg-soft);color:var(--royal-ink);font-size:18px;transition:transform .2s}
+.faq-i[open] summary::after{transform:rotate(45deg)}
+.faq-i summary:focus-visible{outline:2px solid var(--royal);outline-offset:4px;border-radius:6px}
+.faq-i p{margin:0 0 18px;color:var(--muted);font-size:15px;line-height:1.6;max-width:62ch}
+@media (max-width:860px){.faq-wrap{grid-template-columns:minmax(0,1fr)}}
 /* Feature filter */
 .feat-filter{position:sticky;top:76px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;margin:-8px 0 8px;padding:10px 0;background:var(--bg)}
 .feat-filter button{font:inherit;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--hair,var(--line));background:var(--surface);color:var(--muted);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
@@ -988,7 +1007,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
 @media (max-width:1060px) and (min-width:601px){.fgroup .features{grid-template-columns:repeat(2,minmax(0,1fr))}.fgroup .feat:last-child:nth-child(odd){grid-column:span 2}}
 @media (max-width:600px){.fgroup .features{grid-template-columns:minmax(0,1fr)}.feat-filter{top:60px;flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.feat-filter::-webkit-scrollbar{display:none}.feat-filter button{flex:none}}
 </style>
-<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://www.classknot.in/#zeshin", "name": "Zeshin", "slogan": "Beyond the Build", "url": "https://www.classknot.in/", "logo": "https://www.classknot.in/assets/logo.png", "contactPoint": [{"@type": "ContactPoint", "telephone": "+91-6374169846", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English"]}], "email": "zeshin.company@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Ramanathapuram", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}}, {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "ClassKnot", "alternateName": "ClassKnot School Management Software", "description": "School management app that connects parents, teachers and the school office: attendance, notices and consent forms, private parent–teacher chat, report cards with CBSE grades, UPI fee payments, live school bus tracking, early pickup gate passes and more, in English, Hindi and Tamil.", "applicationCategory": "EducationalApplication", "applicationSubCategory": "School Management Software", "operatingSystem": "Android, iOS", "url": "https://www.classknot.in/", "image": "https://www.classknot.in/og-image.jpg", "publisher": {"@id": "https://www.classknot.in/#zeshin"}, "featureList": ["Parents: Today at a glance", "Parents: Notices, homework, consent forms & polls", "Parents: Message a teacher", "Parents: Call a teacher", "Parents: School calendar", "Parents: Your child's page", "Parents: Parent–teacher meetings", "Parents: Raise a concern", "Parents: Pay fees by UPI", "Parents: Photos", "Parents: School bus", "Parents: Early pickup gate pass", "Parents: Portfolio", "Parents: Behaviour points", "Parents: Class parent group", "Teachers: Post to families", "Teachers: Take attendance", "Teachers: Leave requests", "Teachers: Messages & office hours", "Teachers: Timetable & report cards", "Teachers: Meetings & concerns", "Teachers: Photos", "Teachers: Behaviour points", "Teachers: Portfolio", "Teachers: Gate passes & check-out", "Teachers: Run the school bus", "Teachers: Moderate a parent group", "Teachers: Call a parent", "School office: Guided school setup", "School office: School overview", "School office: Fee requests", "School office: Emergency alert", "School office: Unread follow-up", "School office: School calendar", "School office: Bus routes", "School office: Behaviour list", "School office: Connected services", "School office: Gate & bus staff", "Settings: Notifications", "Settings: Language", "Settings: Translate to my language", "Settings: Data saver", "Settings: Offline"], "offers": {"@type": "Offer", "price": "990", "priceCurrency": "INR", "description": "Per student, per academic year. Faculty access free.", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "990", "priceCurrency": "INR", "unitText": "per student per academic year"}}, "inLanguage": ["en", "hi", "ta"]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "ClassKnot", "url": "https://www.classknot.in/", "publisher": {"@id": "https://www.classknot.in/#zeshin"}, "inLanguage": "en-IN"}]</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "@id": "https://zeshin.in/#org", "name": "Zeshin", "slogan": "Beyond the Build", "url": "https://zeshin.in/", "logo": "https://classknot.zeshin.in/assets/zeshin.png", "contactPoint": [{"@type": "ContactPoint", "telephone": "+91-6374169846", "contactType": "sales", "areaServed": "IN", "availableLanguage": ["English", "Tamil", "Hindi"], "email": "zeshin.company@gmail.com"}], "email": "zeshin.company@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Ramanathapuram", "addressRegion": "Tamil Nadu", "addressCountry": "IN"}, "sameAs": ["https://zeshin.in/"], "parentOrganization": {"@type": "Organization", "name": "Blunar Co", "url": "https://blunar.co.in/"}}, {"@context": "https://schema.org", "@type": ["SoftwareApplication", "MobileApplication"], "name": "ClassKnot", "alternateName": "ClassKnot School Management Software", "description": "School management app that connects parents, teachers and the school office: attendance, notices and consent forms, private parent–teacher chat, report cards with CBSE grades, UPI fee payments, live school bus tracking, early pickup gate passes and more, in English, Hindi and Tamil.", "applicationCategory": "EducationalApplication", "applicationSubCategory": "School Management Software", "operatingSystem": "Android, iOS", "url": "https://classknot.zeshin.in/", "image": "https://classknot.zeshin.in/og-image.jpg", "publisher": {"@id": "https://zeshin.in/#org"}, "featureList": ["Parents: Today at a glance", "Parents: Notices, homework, consent forms & polls", "Parents: Message a teacher", "Parents: Call a teacher", "Parents: School calendar", "Parents: Your child's page", "Parents: Parent–teacher meetings", "Parents: Raise a concern", "Parents: Pay fees by UPI", "Parents: Photos", "Parents: School bus", "Parents: Early pickup gate pass", "Parents: Portfolio", "Parents: Behaviour points", "Parents: Class parent group", "Teachers: Post to families", "Teachers: Take attendance", "Teachers: Leave requests", "Teachers: Messages & office hours", "Teachers: Timetable & report cards", "Teachers: Meetings & concerns", "Teachers: Photos", "Teachers: Behaviour points", "Teachers: Portfolio", "Teachers: Gate passes & check-out", "Teachers: Run the school bus", "Teachers: Moderate a parent group", "Teachers: Call a parent", "School office: Guided school setup", "School office: School overview", "School office: Fee requests", "School office: Emergency alert", "School office: Unread follow-up", "School office: School calendar", "School office: Bus routes", "School office: Behaviour list", "School office: Connected services", "School office: Gate & bus staff", "Settings: Notifications", "Settings: Language", "Settings: Translate to my language", "Settings: Data saver", "Settings: Offline"], "offers": {"@type": "Offer", "price": "990", "priceCurrency": "INR", "description": "Per student, per academic year. Faculty access free.", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "990", "priceCurrency": "INR", "unitText": "per student per academic year"}, "url": "https://classknot.zeshin.in/#pricing", "availability": "https://schema.org/InStock", "seller": {"@id": "https://zeshin.in/#org"}}, "inLanguage": ["en", "hi", "ta"], "@id": "https://classknot.zeshin.in/#app", "creator": {"@id": "https://zeshin.in/#org"}, "logo": "https://classknot.zeshin.in/icon-512.png", "countriesSupported": "IN", "availableOnDevice": "Android, iPhone", "audience": {"@type": "EducationalAudience", "educationalRole": ["parent", "teacher", "administrator"]}}, {"@context": "https://schema.org", "@type": "WebSite", "name": "ClassKnot", "url": "https://classknot.zeshin.in/", "publisher": {"@id": "https://zeshin.in/#org"}, "inLanguage": "en-IN", "@id": "https://classknot.zeshin.in/#website"}, {"@context": "https://schema.org", "@type": "WebPage", "@id": "https://classknot.zeshin.in/#webpage", "url": "https://classknot.zeshin.in/", "name": "ClassKnot – School Management App for Indian Schools", "description": "School management app for Indian schools: attendance alerts, parent–teacher chat, report cards, UPI fees, bus tracking & gate passes. English, Hindi & Tamil.", "isPartOf": {"@id": "https://classknot.zeshin.in/#website"}, "about": {"@id": "https://classknot.zeshin.in/#app"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://classknot.zeshin.in/og-image.jpg", "width": 1200, "height": 630}, "inLanguage": "en-IN", "dateModified": "2026-12-16"}, {"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://classknot.zeshin.in/#faq", "mainEntity": [{"@type": "Question", "name": "What is ClassKnot?", "acceptedAnswer": {"@type": "Answer", "text": "ClassKnot is a school management app by Zeshin that connects parents, teachers and the school office. It has 43 features, including attendance alerts, notices and consent forms, private parent–teacher chat, report cards, UPI fee payments, live school bus tracking and early pickup gate passes. It runs on Android and iPhone in English, Hindi and Tamil."}}, {"@type": "Question", "name": "How much does ClassKnot cost?", "acceptedAnswer": {"@type": "Answer", "text": "ClassKnot costs ₹990 per student per academic year, with every feature included. Access for teachers and staff is free, and there is no setup fee."}}, {"@type": "Question", "name": "Who pays for ClassKnot, the school or the parents?", "acceptedAnswer": {"@type": "Answer", "text": "ClassKnot partners directly with schools, and the subscription is paid by parents."}}, {"@type": "Question", "name": "Are parents' and teachers' phone numbers kept private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Phone numbers are never shown to other parents: not in class groups, not in calls and not on the bus. Parents and teachers chat and call inside the app without seeing each other's number, and each family sees only its own children."}}, {"@type": "Question", "name": "Can parents pay school fees in the app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Parents tap pay and their own UPI app opens with the school's account and the amount filled in. They enter the UTR, and the school office checks and confirms the payment. ClassKnot never holds the money. Cash, cheque and bank payments can be recorded by the office."}}, {"@type": "Question", "name": "Does ClassKnot have school bus tracking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. While a trip runs, the staff phone on the bus shares its position every 15 seconds. Parents see how many stops away the bus is and get a notification when the trip starts and when the bus nears their stop. Only families of children on that bus can follow it."}}, {"@type": "Question", "name": "How does a school get started with ClassKnot?", "acceptedAnswer": {"@type": "Answer", "text": "The school adds its name, logo and colour, then imports staff and students from a CSV file, or syncs them from its ERP. Parents and staff can then sign in straight away with their mobile number and a one-time code. There are no passwords to remember."}}, {"@type": "Question", "name": "Does ClassKnot work on basic phones and slow internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Data saver makes photo uploads smaller and the offline store lighter, and the last 30 days of updates stay readable without a connection."}}]}]</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1041,7 +1060,7 @@ form.demo{border-radius:16px;box-shadow:none!important}
 <header class="nav" id="nav">
   <div class="wrap">
     <div class="nav-in">
-      <a class="brand" href="#top" aria-label="ClassKnot home"><img class="nav-logo lk-on-dark" src="assets/logo-light.png" alt="ClassKnot — Connecting Campus Operations to Parents Trust" width="1000" height="221"><img class="nav-logo lk-on-light" src="assets/logo.png" alt="" aria-hidden="true" width="1000" height="221"></a>
+      <a class="brand" href="#top" aria-label="ClassKnot home"><img class="nav-logo lk-on-dark" src="assets/logo-light.png" alt="ClassKnot — Connecting Campus Operations to Parents Trust" width="600" height="133"><img class="nav-logo lk-on-light" src="assets/logo.png" alt="" aria-hidden="true" width="600" height="133"></a>
       <nav aria-label="Primary">
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -1416,6 +1435,27 @@ form.demo{border-radius:16px;box-shadow:none!important}
   </div>
 </section>
 
+<!-- FAQ -->
+<section class="sec" id="faq" aria-labelledby="faq-h" style="padding-top:0">
+  <div class="wrap faq-wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Questions</span>
+      <h2 id="faq-h">Questions schools and parents ask.</h2>
+      <p>Have another question? Message us on WhatsApp at +91 63741 69846.</p>
+    </div>
+    <div class="faq reveal">
+      <details class="faq-i"><summary>What is ClassKnot?</summary><p>ClassKnot is a school management app by Zeshin that connects parents, teachers and the school office. It has 43 features, including attendance alerts, notices and consent forms, private parent–teacher chat, report cards, UPI fee payments, live school bus tracking and early pickup gate passes. It runs on Android and iPhone in English, Hindi and Tamil.</p></details>
+      <details class="faq-i"><summary>How much does ClassKnot cost?</summary><p>ClassKnot costs ₹990 per student per academic year, with every feature included. Access for teachers and staff is free, and there is no setup fee.</p></details>
+      <details class="faq-i"><summary>Who pays for ClassKnot, the school or the parents?</summary><p>ClassKnot partners directly with schools, and the subscription is paid by parents.</p></details>
+      <details class="faq-i"><summary>Are parents' and teachers' phone numbers kept private?</summary><p>Yes. Phone numbers are never shown to other parents: not in class groups, not in calls and not on the bus. Parents and teachers chat and call inside the app without seeing each other's number, and each family sees only its own children.</p></details>
+      <details class="faq-i"><summary>Can parents pay school fees in the app?</summary><p>Yes. Parents tap pay and their own UPI app opens with the school's account and the amount filled in. They enter the UTR, and the school office checks and confirms the payment. ClassKnot never holds the money. Cash, cheque and bank payments can be recorded by the office.</p></details>
+      <details class="faq-i"><summary>Does ClassKnot have school bus tracking?</summary><p>Yes. While a trip runs, the staff phone on the bus shares its position every 15 seconds. Parents see how many stops away the bus is and get a notification when the trip starts and when the bus nears their stop. Only families of children on that bus can follow it.</p></details>
+      <details class="faq-i"><summary>How does a school get started with ClassKnot?</summary><p>The school adds its name, logo and colour, then imports staff and students from a CSV file, or syncs them from its ERP. Parents and staff can then sign in straight away with their mobile number and a one-time code. There are no passwords to remember.</p></details>
+      <details class="faq-i"><summary>Does ClassKnot work on basic phones and slow internet?</summary><p>Yes. Data saver makes photo uploads smaller and the offline store lighter, and the last 30 days of updates stay readable without a connection.</p></details>
+    </div>
+  </div>
+</section>
+
 <!-- FINAL CTA -->
 <section class="band sec" id="demo" aria-labelledby="final-h">
   <div class="wrap final">
@@ -1473,12 +1513,12 @@ form.demo{border-radius:16px;box-shadow:none!important}
         </div>
       </div>
       <div><h4>Product</h4><ul><li><a href="#about">About</a></li><li><a href="#features">Features</a></li><li><a href="#parents">Parent Portal</a></li><li><a href="#management">For Management</a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="#pricing">Pricing</a></li><li><a href="#why">Why ClassKnot</a></li><li><a href="#demo">Book a demo</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#pricing">Pricing</a></li><li><a href="#why">Why ClassKnot</a></li><li><a href="#faq">FAQ</a></li><li><a href="#demo">Book a demo</a></li></ul></div>
       <div><h4>Contact</h4><ul><li style="word-break:break-all">zeshin.company@gmail.com</li><li><a class="foot-wa" href="https://wa.me/916374169846" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>+91 63741 69846</a></li><li class="ph">Office address</li><li>Ramanathapuram, Tamil Nadu</li></ul></div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 Zeshin. All rights reserved.</span>
-      <span class="zeshin"><small class="by">A product of</small><img class="zeshin-mark" src="assets/zeshin-light.png" alt="Zeshin logo" width="199" height="200"><b>ZESHIN</b><i></i><span>Beyond the Build</span></span>
+      <span class="zeshin"><small class="by">A product of</small><img class="zeshin-mark" src="assets/zeshin-light.png" alt="Zeshin logo" width="199" height="200" loading="lazy" decoding="async"><b>ZESHIN</b><i></i><span>Beyond the Build</span></span>
     </div>
   </div>
 </footer>

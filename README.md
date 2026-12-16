@@ -30,7 +30,7 @@ python3 -m http.server 8000
 
 Upload the repository contents to the root of any static host (GitHub Pages, Vercel, Netlify or cPanel).
 
-**Before going live, set your real domain.** The site currently uses `https://www.classknot.in` as a placeholder in:
+The live domain is `https://classknot.zeshin.in`. It is set in:
 - `index.html` (canonical URL, Open Graph and Twitter tags, structured data)
 - `robots.txt`
 - `sitemap.xml`

@@ -1,8 +1,8 @@
 {
   "name": "ClassKnot",
   "short_name": "ClassKnot",
-  "description": "ClassKnot connects school management, teachers and parents in one app: attendance, exams, homework, online fees and parent–teacher chat. ₹990/student/year.",
-  "start_url": "./",
+  "description": "School management app for Indian schools: attendance, notices, parent–teacher chat, report cards, UPI fees, school bus and gate passes.",
+  "start_url": "/",
   "display": "standalone",
   "background_color": "#FFFFFF",
   "theme_color": "#2B2D3E",
@@ -17,5 +17,12 @@
       "sizes": "512x512",
       "type": "image/png"
     }
+  ],
+  "lang": "en-IN",
+  "id": "/",
+  "scope": "/",
+  "categories": [
+    "education",
+    "productivity"
   ]
 }
